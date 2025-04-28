@@ -11,6 +11,15 @@
 # production
 /build
 
+# environment variable
+.env
+.*env
+
+
+
+# personal files
+structure.txt
+
 # misc
 .DS_Store
 .env.local
