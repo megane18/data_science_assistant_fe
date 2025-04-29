@@ -1,0 +1,91 @@
+/* AboutPage.css */
+
+/* Layout */
+.about-container {
+    max-width: 64rem; /* max-w-4xl */
+    margin: 0 auto;
+  }
+  
+  .about-card {
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin-top: 2rem;
+  }
+  
+  .about-content {
+    padding: 2rem;
+  }
+  
+  /* Headings */
+  .about-title {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: bold;
+    color: #1f2937; /* gray-800 */
+    margin-bottom: 1rem;
+  }
+  
+  /* Paragraphs and Text */
+  .about-text {
+    font-size: 1.125rem; /* text-lg */
+    margin-bottom: 1.5rem;
+    color: #374151; /* gray-700 */
+  }
+  
+  .about-section-title {
+    font-size: 1.25rem; /* text-xl */
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: #1f2937; /* gray-800 */
+  }
+  
+  /* Lists */
+  .about-list {
+    list-style-type: disc;
+    padding-left: 1.25rem;
+    margin-bottom: 2rem;
+    color: #374151; /* gray-700 */
+  }
+  
+  .about-list li {
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Get Started Box */
+  .get-started-box {
+    margin-top: 2rem;
+    background-color: #eff6ff; /* blue-50 */
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid #dbeafe; /* blue-100 */
+  }
+  
+  .get-started-title {
+    font-size: 1.25rem; /* text-xl */
+    font-weight: 600;
+    color: #1e40af; /* blue-800 */
+    margin-bottom: 0.75rem;
+  }
+  
+  .get-started-text {
+    margin-bottom: 1rem;
+    color: #374151; /* gray-700 */
+  }
+  
+  /* Button */
+  .get-started-button {
+    display: inline-block;
+    background-color: #2563eb; /* blue-600 */
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 0.375rem;
+    text-decoration: none;
+    transition: background-color 0.3s;
+  }
+  
+  .get-started-button:hover {
+    background-color: #1d4ed8; /* blue-700 */
+  }
+  

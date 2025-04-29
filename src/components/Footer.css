@@ -1,0 +1,16 @@
+/* Footer.css */
+
+.footer {
+    background-color: #f3f4f6; /* gray-100 */
+    padding: 1rem;
+    margin-top: 2rem;
+  }
+  
+  .footer-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 0.875rem; /* text-sm */
+    color: #4b5563; /* gray-600 */
+  }
+  

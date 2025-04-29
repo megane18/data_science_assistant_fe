@@ -1,0 +1,124 @@
+/* SolutionDisplay.css */
+
+.solution-container {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .solution-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .solution-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+  
+  .start-over-button {
+    color: #2563eb; /* blue-600 */
+    text-decoration: none;
+  }
+  
+  .start-over-button:hover {
+    color: #1d4ed8; /* blue-800 */
+  }
+  
+  .section {
+    margin-bottom: 1.5rem;
+  }
+  
+  .section-box {
+    background-color: #eff6ff; /* blue-50 */
+    padding: 1rem;
+    border-radius: 0.375rem;
+  }
+  
+  .section-title {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+  
+  .libraries-list,
+  .export-options,
+  .customize-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .library-item,
+  .export-button,
+  .customize-button {
+    background-color: #dbeafe; /* blue-100 */
+    color: #1e40af; /* blue-800 */
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+  }
+  
+  .export-button {
+    background-color: #d1fae5; /* green-100 */
+    color: #065f46; /* green-800 */
+    padding: 0.5rem 0.75rem;
+  }
+  
+  .export-button:hover {
+    background-color: #a7f3d0; /* green-200 */
+  }
+  
+  .customize-button {
+    padding: 0.5rem 0.75rem;
+  }
+  
+  .customize-button:hover {
+    filter: brightness(95%);
+  }
+  
+  .model-list,
+  .step-list {
+    list-style-type: disc;
+    padding-left: 1.25rem;
+    margin-top: 0.5rem;
+  }
+  
+  .step-list {
+    list-style-type: decimal;
+  }
+  
+  .code-block {
+    background-color: #1f2937; /* gray-800 */
+    color: white;
+    padding: 1rem;
+    border-radius: 0.375rem;
+    overflow-x: auto;
+    font-family: monospace;
+    font-size: 0.875rem;
+  }
+  
+  .interpretation-box {
+    background-color: #fef9c3; /* yellow-50 */
+    padding: 1rem;
+    border-radius: 0.375rem;
+  }
+  
+  .divider {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #d1d5db; /* light gray */
+  }
+  
+  .customize-options .customize-button.bg-purple {
+    background-color: #ede9fe; /* purple-100 */
+    color: #6b21a8; /* purple-800 */
+  }
+  
+  .customize-options .customize-button.bg-gray {
+    background-color: #f3f4f6; /* gray-100 */
+    color: #374151; /* gray-800 */
+  }
+  

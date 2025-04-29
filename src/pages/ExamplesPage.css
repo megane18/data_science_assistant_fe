@@ -1,0 +1,168 @@
+/* ExamplesPage.css */
+
+/* Loading */
+.loading-container {
+    text-align: center;
+    padding: 2.5rem 0;
+  }
+  
+  .loading-spinner {
+    animation: spin 1s linear infinite;
+    border-radius: 9999px;
+    height: 3rem;
+    width: 3rem;
+    border-bottom: 2px solid #3b82f6; /* blue-500 */
+    margin: 0 auto;
+  }
+  
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+  .loading-text {
+    margin-top: 1rem;
+    color: #4b5563; /* gray-600 */
+  }
+  
+  /* Main container */
+  .examples-container {
+    max-width: 72rem; /* max-w-6xl */
+    margin: 0 auto;
+  }
+  
+  /* Title */
+  .examples-title-section {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .examples-title {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: bold;
+    color: #1f2937; /* gray-800 */
+    margin-bottom: 0.5rem;
+  }
+  
+  .examples-subtitle {
+    color: #4b5563; /* gray-600 */
+  }
+  
+  /* Grid */
+  .examples-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  @media (min-width: 768px) {
+    .examples-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .examples-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  /* Cards */
+  .example-card {
+    background-color: white;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb; /* gray-200 */
+    transition: box-shadow 0.3s;
+  }
+  
+  .example-card:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .example-card-content {
+    padding: 1.5rem;
+  }
+  
+  /* Card Header */
+  .example-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.75rem;
+  }
+  
+  .example-title {
+    font-size: 1.25rem; /* text-xl */
+    font-weight: 600;
+    color: #1f2937; /* gray-800 */
+  }
+  
+  /* Difficulty badge */
+  .difficulty-badge {
+    font-size: 0.75rem; /* text-xs */
+    font-weight: 500;
+    padding: 0.25rem 0.5rem;
+    border-radius: 9999px;
+  }
+  
+  .difficulty-beginner {
+    background-color: #d1fae5; /* green-100 */
+    color: #065f46; /* green-800 */
+  }
+  
+  .difficulty-intermediate {
+    background-color: #fef9c3; /* yellow-100 */
+    color: #92400e; /* yellow-800 */
+  }
+  
+  .difficulty-advanced {
+    background-color: #fee2e2; /* red-100 */
+    color: #991b1b; /* red-800 */
+  }
+  
+  /* Card Description */
+  .example-description {
+    color: #4b5563; /* gray-600 */
+    margin-bottom: 1rem;
+  }
+  
+  /* Tags and Links */
+  .example-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .analysis-type-tag {
+    background-color: #dbeafe; /* blue-100 */
+    color: #1e40af; /* blue-800 */
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.375rem;
+  }
+  
+  .use-example-link {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #2563eb; /* blue-600 */
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  
+  .use-example-link:hover {
+    color: #1d4ed8; /* blue-800 */
+  }
+  
+  /* Error box */
+  .error-box {
+    margin-top: 1.5rem;
+    background-color: #fee2e2; /* red-100 */
+    border: 1px solid #f87171; /* red-400 */
+    color: #b91c1c; /* red-700 */
+    padding: 1rem;
+    border-radius: 0.5rem;
+  }
+  

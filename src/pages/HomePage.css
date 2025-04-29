@@ -1,0 +1,98 @@
+/* HomePage.css */
+
+/* Centered loading spinner */
+.loading-container {
+    text-align: center;
+    padding: 2.5rem 0;
+  }
+  
+  .loading-spinner {
+    animation: spin 1s linear infinite;
+    border-radius: 9999px;
+    height: 3rem;
+    width: 3rem;
+    border-bottom: 2px solid #3b82f6; /* blue-500 */
+    margin: 0 auto;
+  }
+  
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+  .loading-text {
+    margin-top: 1rem;
+    color: #4b5563; /* gray-600 */
+  }
+  
+  /* Error box */
+  .error-box {
+    background-color: #fee2e2; /* red-100 */
+    border: 1px solid #f87171; /* red-400 */
+    color: #b91c1c; /* red-700 */
+    padding: 1rem;
+    border-radius: 0.5rem;
+  }
+  
+  .error-title {
+    font-weight: bold;
+  }
+  
+  .try-again-button {
+    margin-top: 0.5rem;
+    color: #2563eb; /* blue-600 */
+    text-decoration: underline;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  
+  /* Main content */
+  .main-content {
+    max-width: 48rem; /* max-w-3xl */
+    margin: 0 auto;
+  }
+  
+  .heading-section {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .main-heading {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: bold;
+    color: #1f2937; /* gray-800 */
+    margin-bottom: 0.5rem;
+  }
+  
+  .subheading {
+    color: #4b5563; /* gray-600 */
+  }
+  
+  /* How it works box */
+  .how-it-works {
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #eff6ff; /* blue-50 */
+    border: 1px solid #dbeafe; /* blue-100 */
+    border-radius: 0.5rem;
+  }
+  
+  .how-it-works-title {
+    font-size: 1.125rem; /* text-lg */
+    font-weight: 500;
+    color: #1e40af; /* blue-800 */
+    margin-bottom: 0.5rem;
+  }
+  
+  .how-it-works-list {
+    list-style-type: decimal;
+    padding-left: 1.25rem;
+    color: #1e40af; /* blue-800 */
+  }
+  
+  .how-it-works-list li {
+    margin-bottom: 0.5rem;
+  }
+  

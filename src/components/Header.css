@@ -1,0 +1,46 @@
+/* Header.css */
+
+.header {
+    background-color: #2563eb; /* blue-600 */
+    color: white;
+    padding: 1rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  .header-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .header-title {
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+  }
+  
+  .header-subtitle {
+    font-size: 0.875rem; /* text-sm */
+  }
+  
+  .header-nav ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .header-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: text-decoration 0.2s;
+  }
+  
+  .header-nav a:hover {
+    text-decoration: underline;
+  }
+  
